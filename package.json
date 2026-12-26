@@ -1,0 +1,4 @@
+{ "name": "trinta-corvins", "private": true, "version": "0.1.0", "type": "module",
+  "scripts": { "dev": "vite --host 0.0.0.0 --port 3000", "build": "vite build", "preview": "vite preview", "test": "node --no-warnings teste.ts" },
+  "dependencies": { "three": "0.186.1", "@dimforge/rapier3d-compat": "0.21.0" },
+  "devDependencies": { "typescript": "^5.9.0", "vite": "^8.0.0", "@types/three": "0.186.0" } }
